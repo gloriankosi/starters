@@ -1,0 +1,7 @@
+/bin
+/decoded_images
+/general_images
+/include
+/lib
+/share
+*.parquet
